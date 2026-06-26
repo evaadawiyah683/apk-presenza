@@ -1,0 +1,6 @@
+{
+  "name": "Presenza",
+  "description": "Sistem Dashboard Kehadiran Tenaga Pendidik",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
